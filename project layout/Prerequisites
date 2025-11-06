@@ -1,0 +1,5 @@
+A GitHub repo with your Node/React app.
+package.json includes:
+"test": your test command (e.g., react-scripts test)
+"build": your build command (e.g., react-scripts build)
+Default branch is main.
