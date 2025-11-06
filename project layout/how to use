@@ -1,0 +1,21 @@
+(React + GitHub Pages) Configure your app for Pages
+If your site will be at https://USERNAME.github.io/REPO:
+In package.json, either set "homepage": "." for relative paths OR set the full URL:
+"homepage": "https://USERNAME.github.io/REPO"
+If using React Router, consider adding a 404.html during build (optional) to support SPA routing on Pages.
+Enable GitHub Pages
+In GitHub: Settings → Pages → Build and deployment → Source: GitHub Actions.
+The first successful “Deploy to GitHub Pages” run will publish your site.
+Commit and push
+Commit the workflow file and push to main:
+git add .github/workflows/main.yml
+git commit -m "Add CI/CD workflow"
+git push origin main
+Watch the workflow run
+Go to the Actions tab in your repo.
+You’ll see:
+Build and Test job (install → test → build → upload artifact)
+Deploy to GitHub Pages job
+Access your deployed app
+After a successful deploy, the job output shows the page_url.
+Or visit: https://USERNAME.github.io/REPO
